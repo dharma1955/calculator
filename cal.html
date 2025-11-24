@@ -1,0 +1,57 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>CALCULATOR</title>
+    </head>
+    <body>
+        <h1> CALCULATOR</h1>
+        <input type="number" id="num1" placeholder="enter num 1">
+        <br>
+        <br>
+        <input type="number" id="num2" placeholder="enter num2">
+        <br>
+        <br>
+        
+        <button onclick="add()">addition</button>
+        <button onclick="sub()">subtraction</button>
+        <button onclick="div()">division</button>
+        <button onclick="mul()">multiplication</button>
+        <br>
+        <br>
+        <p id="result" ">output</p>
+
+
+        <script>
+            function add(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                document.getElementById("result").innerHTML=a+b;
+
+            }
+            function sub(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                document.getElementById("result").innerHTML=a-b;
+
+            }
+            function mul(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                document.getElementById("result").innerHTML=a*b;
+
+            }
+            function div(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                document.getElementById("result").innerHTML=a/b;
+
+            }
+
+        </script>
+
+
+
+    </body>
+
+    
+</html>
